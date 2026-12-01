@@ -1,0 +1,15 @@
+# Entorno de Python
+venv/
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tablas y figuras generadas por analisis.ipynb
+salida/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
